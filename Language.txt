@@ -1,0 +1,40 @@
+Free Basic 1.04
+GNU c 4.9
+GNU c x32 4.9
+Mono C# 5.2.0
+GNU c11 4.9
+GNU c++ 4.9
+GNU c++ 11 4.9
+GNU c++17 7.3
+dmd
+Delphi (FPC 3.2.0)
+gc go
+gcc go
+Haskell 7.10.2
+Oracle Java 7
+Oracle Java 7 x32
+Oracle Java 8
+Kotlin 1.1.50 (JRE 1.8.0)
+Kotlin 1.3.50 (JRE 1.8.0)
+OpenJDK Java 11
+Node JS 8.16
+Node JS 0.10.28
+ocaml 4.02.3
+Swift 4.1.1
+Free pascal 2.4.4
+Free Pascal 2.6.2
+PascalABC.NET 3.7.2
+PascalABC.NET 3.5.1
+Perl 5.14
+PHP 5.3.10
+PHP 7.3.5
+Python 2.7 (PyPy 4.0.0)
+Python 2.7
+Python 3.6
+R
+Ruby 1.9.3
+Ruby 2.2.3
+Rust 1.2
+Scala 2.9.1
+GNU bash 4.2.24
+(special) python37+tensorflow
